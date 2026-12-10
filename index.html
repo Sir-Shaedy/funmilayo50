@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funmilayo Omobola Florence Musa (née Sanyaolu): Celebrating 50 Years</title>
+  <meta name="description" content="A golden jubilee chronicle celebrating the life, legacy, and family of Funmilayo Omobola Florence Musa (née Sanyaolu): Super Head Teacher I, matriarch, and scholar." />
+  <link rel="icon" href="assets/images/hero-portrait.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Funmilayo Omobola Florence Musa: Celebrating 50 Years" />
+  <meta property="og:description" content="Fifty years of grace and grit: the life, journey, lineage, and tributes of Funmilayo Musa (née Sanyaolu)." />
+  <meta property="og:image" content="assets/images/hero-portrait.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Funmilayo Omobola Florence Musa: Celebrating 50 Years" />
+  <meta name="twitter:description" content="Fifty years of grace and grit: the life, journey, lineage, and tributes of Funmilayo Musa (née Sanyaolu)." />
+  <meta name="twitter:image" content="assets/images/hero-portrait.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            parchment: '#F3EDE2',
+            charcoal: '#1E1C1A',
+            muted: '#5C564E',
+            gold: '#A68246',
+            goldLight: '#C5A467',
+            hairline: '#E2D9C8',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold/20 selection:text-charcoal">
+
+  <!-- Standard Sticky Header -->
+  <header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-6">
+      <!-- Brand -->
+      <button onclick="switchView('matrix')" class="group flex items-baseline gap-2 min-w-0 focus:outline-none">
+        <span class="editorial-serif text-xl sm:text-2xl font-semibold tracking-tight text-charcoal group-hover:text-gold transition-colors truncate">
+          Funmilayo Musa
+        </span>
+        <span class="hidden sm:inline editorial-serif italic text-base font-normal text-muted shrink-0">née Sanyaolu</span>
+      </button>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 lg:gap-10" aria-label="Primary Navigation">
+        <button onclick="switchView('matrix')" id="nav-matrix" class="nav-link is-active text-xs tracking-[0.18em] uppercase font-medium py-2">
+          Lineage Matrix
+        </button>
+        <button onclick="switchView('journey')" id="nav-journey" class="nav-link text-xs tracking-[0.18em] uppercase font-medium py-2">
+          Her Journey
+        </button>
+        <button onclick="switchView('tributes')" id="nav-tributes" class="nav-link text-xs tracking-[0.18em] uppercase font-medium py-2">
+          Tributes
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Open Navigation Menu" aria-expanded="false" class="md:hidden p-2.5 rounded-full border border-hairline text-charcoal hover:bg-parchment transition-colors focus:outline-none">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Overlay (bento) -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 md:hidden hidden" aria-hidden="true">
+      <div class="mm-backdrop absolute inset-0 bg-charcoal/40 backdrop-blur-sm"></div>
+      <div class="mm-panel absolute inset-0 bg-ivory flex flex-col">
+        <div class="flex items-center justify-between px-6 h-20 border-b border-hairline shrink-0">
+          <span class="editorial-serif text-xl font-semibold text-charcoal">
+            Funmilayo Musa <span class="italic font-normal text-muted text-base">née Sanyaolu</span>
+          </span>
+          <button onclick="toggleMobileMenu()" aria-label="Close Navigation Menu" class="p-2.5 rounded-full border border-hairline text-charcoal hover:bg-parchment transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="flex-grow px-6 py-8 overflow-y-auto" aria-label="Mobile Navigation">
+          <p class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-5">Explore the Chronicle</p>
+
+          <div class="grid grid-cols-2 gap-4">
+            <!-- Large tile -->
+            <button onclick="menuNavigate('matrix')" class="mm-tile col-span-2 group relative overflow-hidden rounded-2xl bg-charcoal text-ivory p-6 text-left border border-gold/50 shadow-md">
+              <div class="absolute top-0 right-0 w-24 h-24 bg-gold/15 rounded-bl-full pointer-events-none"></div>
+              <span class="relative block text-[11px] uppercase tracking-[0.24em] text-goldLight font-semibold mb-2">01</span>
+              <span class="relative block editorial-serif text-2xl font-normal leading-tight">Lineage Matrix</span>
+              <span class="relative block text-xs text-ivory/70 mt-1">The Sanyaolu &amp; Musa family tree</span>
+            </button>
+
+            <!-- Small tile -->
+            <button onclick="menuNavigate('journey')" class="mm-tile rounded-2xl bg-parchment border border-hairline hover:border-gold p-5 text-left transition-colors">
+              <span class="block text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-2">02</span>
+              <span class="block editorial-serif text-xl font-semibold text-charcoal leading-snug">Her Journey</span>
+              <span class="block text-[11px] text-muted mt-1">Fifty years in five chapters</span>
+            </button>
+
+            <!-- Small tile -->
+            <button onclick="menuNavigate('tributes')" class="mm-tile rounded-2xl bg-gradient-to-br from-[#FBF3E2] to-[#F0E2C6] border border-gold/40 hover:border-gold p-5 text-left transition-colors">
+              <span class="block text-[11px] uppercase tracking-[0.24em] text-gold font-semibold mb-2">03</span>
+              <span class="block editorial-serif text-xl font-semibold text-charcoal leading-snug">Tributes</span>
+              <span class="block text-[11px] text-muted mt-1">Voices of love &amp; honor</span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="px-6 py-6 border-t border-hairline flex items-center justify-between text-[11px] uppercase tracking-widest text-muted shrink-0">
+          <span>18 December 1976 to 2026</span>
+          <span class="text-gold">Golden Jubilee</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow">
+
+    <!-- ========================================================= -->
+    <!-- VIEW 1: HOME & INTERACTIVE FAMILY LINEAGE MATRIX          -->
+    <!-- ========================================================= -->
+    <section id="view-matrix" class="view-panel">
+      <!-- Editorial Hero Section -->
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-12 pb-14 sm:pt-16 sm:pb-20 border-b border-hairline">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Editorial Typography -->
+          <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+            <span class="inline-block text-xs uppercase tracking-[0.28em] text-gold font-semibold">The Golden Jubilee Chronicle</span>
+
+            <h1 class="editorial-serif hero-title text-4xl sm:text-6xl lg:text-[64px] leading-[1.06] font-normal text-charcoal">
+              <span class="hero-line"><span>Funmilayo Omobola</span></span>
+              <span class="hero-line"><span>Florence <span class="italic hero-accent">Musa</span></span></span>
+            </h1>
+
+            <p class="editorial-serif italic text-2xl sm:text-3xl text-charcoal leading-snug max-w-2xl mx-auto lg:mx-0">
+              Fifty years of grace. A legacy still rising.
+            </p>
+
+            <p class="text-[11px] uppercase tracking-[0.22em] text-muted">
+              née Sanyaolu &bull; Born 18 December 1976, Abeokuta
+            </p>
+
+            <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+              <button onclick="switchView('journey')" class="px-7 py-3.5 rounded-full bg-charcoal text-ivory text-sm font-medium tracking-wide hover:bg-gold transition-colors duration-300 shadow-sm">
+                Read Her Story
+              </button>
+              <a href="#lineage-matrix-section" class="px-7 py-3.5 rounded-full border border-charcoal/25 text-charcoal text-sm font-medium tracking-wide hover:border-charcoal hover:bg-parchment transition-colors duration-300">
+                Explore Family Matrix
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Portrait Frame (Interactive Upload Ready) -->
+          <div class="lg:col-span-5">
+            <div class="relative max-w-md mx-auto">
+              <div class="absolute -inset-3 border border-gold/30 rounded-2xl pointer-events-none"></div>
+              <div class="photo-slot relative aspect-[4/5] rounded-xl overflow-hidden bg-parchment border border-hairline shadow-sm group">
+                <img id="img-hero-portrait" src="" alt="Funmilayo Omobola Florence Musa Portrait" class="hidden w-full h-full object-cover" />
+
+                <!-- Elegant Monogram Placeholder -->
+                <div id="placeholder-hero-portrait" class="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-parchment to-[#EAE1D0]">
+                  <div class="w-20 h-20 rounded-full border border-gold/50 flex items-center justify-center mb-5">
+                    <span class="editorial-serif text-3xl italic text-gold">F.M.</span>
+                  </div>
+                  <p class="editorial-serif text-2xl text-charcoal mb-1">Celebrant Portrait</p>
+                  <p class="text-xs text-muted max-w-[220px] leading-relaxed">The celebrant’s 50th birthday portrait</p>
+                </div>
+              </div>
+              <p class="mt-3 text-center text-xs tracking-widest uppercase text-muted">
+                Super Head Teacher I &bull; Matriarch &bull; Scholar
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Family Lineage Matrix -->
+      <div id="lineage-matrix-section" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div>
+            <span class="text-xs uppercase tracking-[0.25em] text-gold font-semibold block mb-2">Generational Architecture</span>
+            <h2 class="editorial-serif text-3xl sm:text-5xl font-normal text-charcoal">The Sanyaolu &amp; Musa Lineage</h2>
+            <p class="mt-2 text-sm sm:text-base text-muted max-w-xl font-light">
+              Select any family member to view their biography and relationship to Funmilayo, or select Funmilayo’s centerpiece card to enter her life story.
+            </p>
+          </div>
+        </div>
+
+        <!-- Matrix Canvas Container -->
+        <div class="space-y-12 relative">
+
+          <!-- GENERATION 0: THE ROOTS -->
+          <div>
+            <div class="flex items-center space-x-4 mb-5">
+              <span class="text-[11px] uppercase tracking-[0.24em] text-muted font-semibold">Generation I: The Roots &amp; Guardianship</span>
+              <div class="h-px flex-grow bg-hairline"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+              <!-- Baba Ebenezer Sanyaolu -->
+              <div onclick="openProfileDrawer('baba_sanyaolu')" class="group cursor-pointer rounded-xl bg-white/70 hover:bg-white border border-hairline hover:border-gold/70 p-6 transition-all duration-300 shadow-[0_2px_10px_rgba(30,28,26,0.02)]">
+                <div class="flex items-center space-x-4">
+                  <div id="thumb-baba_sanyaolu" class="w-14 h-14 rounded-full bg-parchment border border-hairline flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-lg text-gold font-semibold">E.S.</span>
+                  </div>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-gold font-medium">Father</span>
+                    <h3 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors">Baba Ebenezer Sanyaolu</h3>
+                    <p class="text-xs text-muted mt-0.5">Paternal Patriarch &bull; Abeokuta</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mama Abidemi Sanyaolu (née Akamo) -->
+              <div onclick="openProfileDrawer('mama_abidemi')" class="group cursor-pointer rounded-xl bg-white/70 hover:bg-white border border-hairline hover:border-gold/70 p-6 transition-all duration-300 shadow-[0_2px_10px_rgba(30,28,26,0.02)]">
+                <div class="flex items-center space-x-4">
+                  <div id="thumb-mama_abidemi" class="w-14 h-14 rounded-full bg-parchment border border-hairline flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-lg text-gold font-semibold">A.S.</span>
+                  </div>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-gold font-medium">Mother (In Loving Memory)</span>
+                    <h3 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors">Mama Abidemi Sanyaolu</h3>
+                    <p class="text-xs text-muted mt-0.5 italic">née Akamo</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mama Margaret Obadimu (Mama Igbore) -->
+              <div onclick="openProfileDrawer('mama_igbore')" class="group cursor-pointer rounded-xl bg-parchment/60 hover:bg-white border border-hairline hover:border-gold/70 p-6 transition-all duration-300 shadow-[0_2px_10px_rgba(30,28,26,0.02)]">
+                <div class="flex items-center space-x-4">
+                  <div id="thumb-mama_igbore" class="w-14 h-14 rounded-full bg-ivory border border-gold/40 flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-lg text-gold font-semibold">M.O.</span>
+                  </div>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-gold font-medium">Guardian &bull; Aunt</span>
+                    <h3 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors">Mama Margaret Obadimu</h3>
+                    <p class="text-xs text-muted mt-0.5">“Mama Igbore” &bull; Raised Funmilayo</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Daughters of Mama Abidemi (nested under the roots) -->
+            <div class="mt-8 pl-4 sm:pl-8 border-l border-dashed border-hairline">
+              <p class="text-[11px] uppercase tracking-widest text-muted mb-4">The Sanyaolu Siblings &bull; Daughters of Mama Abidemi</p>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Eldest Sister: Sulaimon's Mom (maternal half-sister) -->
+                <div onclick="openProfileDrawer('sulaimon_mom')" class="group cursor-pointer rounded-xl bg-white/80 hover:bg-white border border-hairline hover:border-gold/70 p-6 transition-all">
+                  <div class="flex items-center space-x-4">
+                    <div id="thumb-sulaimon_mom" class="w-14 h-14 rounded-full bg-parchment border border-hairline flex items-center justify-center shrink-0 overflow-hidden">
+                      <span class="editorial-serif text-lg text-gold font-semibold">B.S.</span>
+                    </div>
+                    <div>
+                      <span class="text-[11px] uppercase tracking-wider text-gold font-medium">Eldest Sister</span>
+                      <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors">Bukola Ajoke Sodeinde</h4>
+                      <p class="text-xs text-muted italic">Maternal sister</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mummy Sewa -->
+                <div onclick="openProfileDrawer('mummy_sewa')" class="group cursor-pointer rounded-xl bg-white/80 hover:bg-white border border-hairline hover:border-gold/70 p-6 transition-all">
+                  <div class="flex items-center space-x-4">
+                    <div id="thumb-mummy_sewa" class="w-14 h-14 rounded-full bg-parchment border border-hairline flex items-center justify-center shrink-0 overflow-hidden">
+                      <span class="editorial-serif text-lg text-gold font-semibold">A.A.</span>
+                    </div>
+                    <div>
+                      <span class="text-[11px] uppercase tracking-wider text-gold font-medium">Younger Sister</span>
+                      <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors">Abosede Adeoye</h4>
+                      <p class="text-xs text-muted italic">née Sanyaolu</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Mummy Emerald -->
+                <div onclick="openProfileDrawer('mummy_emerald')" class="group cursor-pointer rounded-xl bg-white/80 hover:bg-white border border-hairline hover:border-gold/70 p-6 transition-all">
+                  <div class="flex items-center space-x-4">
+                    <div id="thumb-mummy_emerald" class="w-14 h-14 rounded-full bg-parchment border border-hairline flex items-center justify-center shrink-0 overflow-hidden">
+                      <span class="editorial-serif text-lg text-gold font-semibold">E.O.</span>
+                    </div>
+                    <div>
+                      <span class="text-[11px] uppercase tracking-wider text-gold font-medium">Youngest Sister</span>
+                      <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors">Elizabeth Oluwatoyin Oladayiye</h4>
+                      <p class="text-xs text-muted italic">née Sanyaolu </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vertical Connector Line -->
+          <div class="flex justify-center -my-4">
+            <div class="h-10 w-px bg-gold/50"></div>
+          </div>
+
+          <!-- GENERATION 1: THE UNION & EXTENDED SIBLINGS -->
+          <div>
+            <div class="flex items-center space-x-4 mb-5">
+              <span class="text-[11px] uppercase tracking-[0.24em] text-muted font-semibold">Generation II: The Union</span>
+              <div class="h-px flex-grow bg-hairline"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+              <!-- Celebrant Card: Funmilayo Musa (Centerpiece) -->
+              <div onclick="openCelebrant('journey')" class="lg:col-span-6 group cursor-pointer rounded-2xl bg-charcoal text-ivory p-7 sm:p-8 border border-gold/60 shadow-md hover:shadow-xl transition-all duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-36 h-36 bg-gold/10 rounded-bl-full pointer-events-none"></div>
+                <div class="flex flex-col sm:flex-row sm:items-center gap-5 relative z-10">
+                  <div id="thumb-funmilayo" class="w-20 h-20 rounded-full bg-gold/20 border-2 border-gold flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-2xl italic text-goldLight">F.M.</span>
+                  </div>
+                  <div class="space-y-1.5">
+                    <div class="inline-flex items-center space-x-2">
+                      <span class="px-2.5 py-0.5 rounded-full bg-gold/25 text-goldLight text-[10px] uppercase tracking-widest font-semibold">
+                        The Celebrant &bull; 50 Years
+                      </span>
+                    </div>
+                    <h3 class="editorial-serif text-2xl sm:text-3xl font-normal text-ivory leading-tight">
+                      Funmilayo Omobola Florence Musa
+                    </h3>
+                    <p class="text-xs text-ivory/75 italic">née Sanyaolu &bull; Super Head Teacher I</p>
+                    <p class="text-xs text-goldLight pt-1 inline-flex items-center font-medium group-hover:translate-x-1 transition-transform">
+                      Read Her Full Biography
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Spouse Card: Engr. Dr. (Chief) Adekunle Ibrahim Musa -->
+              <div onclick="openProfileDrawer('dad_musa')" class="lg:col-span-6 group cursor-pointer rounded-2xl bg-white hover:bg-parchment/40 p-7 sm:p-8 border border-hairline hover:border-gold transition-all duration-300 flex items-center">
+                <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+                  <div id="thumb-dad_musa" class="w-20 h-20 rounded-full bg-parchment border border-gold/40 flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-2xl text-gold font-semibold">A.M.</span>
+                  </div>
+                  <div class="space-y-1.5">
+                    <span class="text-[11px] uppercase tracking-widest text-gold font-semibold">Husband &bull; Married 2002</span>
+                    <h3 class="editorial-serif text-2xl sm:text-3xl font-normal text-charcoal group-hover:text-gold transition-colors leading-tight">
+                      Engr. Dr. (Chief) Adekunle Ibrahim Musa FNSE
+                    </h3>
+                    <p class="text-xs text-muted">The Olunla of Ilugunland &bull; NSE Abeokuta Chairman &bull; Senior Lecturer (Assistant Professor), Olabisi Onabanjo University</p>
+                    <p class="text-xs text-muted pt-1">Click to read his profile and shared journey</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vertical Connector Line -->
+          <div class="flex justify-center -my-4">
+            <div class="h-10 w-px bg-gold/50"></div>
+          </div>
+
+          <!-- GENERATION 2: THE THREE SONS -->
+          <div>
+            <div class="flex items-center space-x-4 mb-5">
+              <span class="text-[11px] uppercase tracking-[0.24em] text-muted font-semibold">Generation III: The Musa Sons</span>
+              <div class="h-px flex-grow bg-hairline"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+              <!-- Son 1: Ayomide -->
+              <div onclick="openProfileDrawer('son_ayomide')" class="group cursor-pointer rounded-xl bg-white/80 hover:bg-white border border-hairline hover:border-gold p-6 transition-all duration-300">
+                <div class="flex items-center space-x-4">
+                  <div id="thumb-son_ayomide" class="w-14 h-14 rounded-full bg-parchment border border-hairline flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-lg text-gold font-semibold">A.T.</span>
+                  </div>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-gold font-medium">First Son</span>
+                    <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors leading-snug">
+                      Ayomide Temidayo Idris Musa
+                    </h4>
+                    <p class="text-xs text-muted mt-1">B.Eng Mechanical Engineering (2023) &bull; MSc in view, University of Ibadan</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Son 2: Ayoyemi -->
+              <div onclick="openProfileDrawer('son_ayoyemi')" class="group cursor-pointer rounded-xl bg-white/80 hover:bg-white border border-hairline hover:border-gold p-6 transition-all duration-300">
+                <div class="flex items-center space-x-4">
+                  <div id="thumb-son_ayoyemi" class="w-14 h-14 rounded-full bg-parchment border border-hairline flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-lg text-gold font-semibold">A.T.</span>
+                  </div>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-gold font-medium">Second Son</span>
+                    <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors leading-snug">
+                      Ayoyemi Temiloluwa Abdulakeem Musa
+                    </h4>
+                    <p class="text-xs text-muted mt-1">B.Eng Electrical Electronics Engineering (2026)</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Son 3 / Co-celebrant: Ayokunle "Isaac" -->
+              <div onclick="openProfileDrawer('son_ayokunle')" class="group relative cursor-pointer rounded-xl bg-gradient-to-br from-[#FBF3E2] to-[#F0E2C6] border border-gold/50 shadow-md hover:shadow-lg hover:border-gold p-6 transition-all duration-300 overflow-hidden">
+                <div class="absolute top-0 right-0 w-20 h-20 bg-gold/10 rounded-bl-full pointer-events-none"></div>
+                <div class="relative flex items-center space-x-4">
+                  <div id="thumb-son_ayokunle" class="w-14 h-14 rounded-full bg-ivory border border-gold/50 flex items-center justify-center shrink-0 overflow-hidden">
+                    <span class="editorial-serif text-lg text-gold font-semibold">A.T.</span>
+                  </div>
+                  <div>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-gold/20 text-gold text-[10px] uppercase tracking-widest font-semibold mb-1">Celebrant &bull; Turning 10</span>
+                    <span class="block text-[11px] uppercase tracking-wider text-gold font-medium">Third Son &bull; Isaac</span>
+                    <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors leading-snug">
+                      Ayokunle Temitayo Jamaldeen Musa
+                    </h4>
+                    <p class="text-xs text-muted mt-1">Pry 6 &bull; Head Boy, Emmanuel Kiddies Academy, Obantoko</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 2: HER JOURNEY (INTERWOVEN LONG-FORM NARRATIVE)      -->
+    <!-- ========================================================= -->
+    <section id="view-journey" class="view-panel hidden">
+      <!-- Journey Header -->
+      <div class="bg-parchment/70 border-b border-hairline py-14 sm:py-20">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 text-center space-y-4">
+          <span class="text-xs uppercase tracking-[0.28em] text-gold font-semibold">Fifty Years of Grace &amp; Grit</span>
+          <h1 class="editorial-serif text-4xl sm:text-6xl font-normal text-charcoal leading-tight">
+            The Life &amp; Odyssey of Funmilayo
+          </h1>
+          <p class="editorial-serif italic text-xl sm:text-2xl text-muted max-w-2xl mx-auto">
+            “She never believed she could reach so far considering the early difficulty, yet grace carried every step.”
+          </p>
+        </div>
+      </div>
+
+      <!-- Five Interwoven Chapters -->
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-24 sm:space-y-32">
+
+        <!-- CHAPTER I -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-5">
+            <div class="photo-slot relative aspect-[4/5] rounded-xl overflow-hidden bg-parchment border border-hairline">
+              <div class="grid grid-cols-2 gap-1 w-full h-full">
+                <img id="img-chapter-1" src="" alt="Baby Funmilayo" class="hidden w-full h-full object-cover" />
+                <img id="img-chapter-1b" src="" alt="Young Funmilayo at three years old" class="hidden w-full h-full object-cover" />
+              </div>
+              <div id="placeholder-chapter-1" class="absolute inset-0 w-full h-full flex flex-col items-center justify-center p-6 text-center bg-parchment">
+                <span class="editorial-serif italic text-gold text-xl mb-1">Archival Plate I</span>
+                <p class="text-xs text-muted">Oke Igbore &amp; Childhood Years (1976–1988)</p>
+                <span class="mt-4 text-[11px] uppercase tracking-widest text-gold border-b border-gold/40 pb-0.5">Archival photograph</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex items-center space-x-3">
+              <span class="text-xs uppercase tracking-[0.24em] text-gold font-semibold">Chapter I &bull; 1976 – 1988</span>
+            </div>
+            <h2 class="editorial-serif text-3xl sm:text-4xl font-normal text-charcoal leading-snug">
+              Roots in Abeokuta &amp; The Spirit of Oke Igbore
+            </h2>
+            <div class="space-y-4 prose-copy">
+              <p class="drop-cap">
+                On the eighteenth of December, 1976, Funmilayo Omobola Florence was born at Lantoro Hospital in the historic rock city of Abeokuta to Baba Ebenezer Sanyaolu and Mama Abidemi Sanyaolu (née Akamo). Her earliest memories were shaped during her first five years in the close-knit neighborhood of Isale Ijeun, where family warmth filled the compound. Yet life tested the young household early: Mama Abidemi passed away when Funmilayo’s youngest sister, Elizabeth Oluwatoyin, was a fragile infant of just four months old.
+              </p>
+              <p>
+                In that season of profound loss, Providence provided a pillar of strength in Oke Igbore. Funmilayo moved to live with her paternal aunt, Mama Margaret Obadimu, revered throughout the community as <em>Mama Igbore</em>. Under Mama Igbore’s firm, affectionate wing, Funmilayo attended African Church Primary School, Oke Igbore (School 2) between 1982 and 1988, learning early that dignity is forged through honest labor.
+              </p>
+              <p>
+                Across the schoolyard and winding paths of Abeokuta, she became affectionately known as <em>“Omo Iya Pupa”</em> and <em>“Omo Iya Olounje.”</em> Every morning before the first school bell rang, she sold warm meals to hungry pupils before taking her own seat in class. After school and on weekends, she hawked ripe oranges, steaming boiled corn, and both cooked and dry rice alongside her aunt, turning hard work into shared laughter. Carrying gallons of kerosene on foot along familiar routes stretching from Igbore through Ijaye and Itoku down to Iso Tin Can, young Funmilayo never complained; instead, those streets taught her an unbreakable resilience that would sustain her for decades to come.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER II -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-7 space-y-5 order-2 lg:order-1">
+            <div class="flex items-center space-x-3">
+              <span class="text-xs uppercase tracking-[0.24em] text-gold font-semibold">Chapter II &bull; 1988 – 2000</span>
+            </div>
+            <h2 class="editorial-serif text-3xl sm:text-4xl font-normal text-charcoal leading-snug">
+              Coming of Age &amp; The Calling to Teach
+            </h2>
+            <div class="space-y-4 prose-copy">
+              <p class="drop-cap">
+                Stepping into adolescence at Igbore High School between 1988 and 1994, Funmilayo carried the same disciplined focus from the marketplace into her studies. Having grown up surrounded by children in the morning food stalls of Oke Igbore, she discovered a natural gift for guiding, nurturing, and instructing young minds. Teaching was never merely an occupation she stumbled upon; it was a calling aligned with her deepest temperament.
+              </p>
+              <p>
+                Determined to formalize her passion, she pursued professional teacher training through the National Teachers’ Institute (NTI), Kaduna. Upon completing her NTI qualification, she stepped into the classroom as a dedicated educator, beginning her teaching journey at St. James Nursery and Primary School in Ijeun Titun.
+              </p>
+              <p>
+                Her reputation for patience, classroom order, and genuine care for every child followed her as she later served at Oyinlola Nursery and Primary School, and subsequently at Akingbogboade School in Ita Iyalode following her marriage. In every school hall she entered, parents trusted her implicitly, recognizing in her the rare teacher who treated every pupil as her own.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 order-1 lg:order-2">
+            <div class="photo-slot relative aspect-[4/5] rounded-xl overflow-hidden bg-parchment border border-hairline">
+              <img id="img-chapter-2" src="" alt="Schooling and Early Teaching" class="hidden w-full h-full object-cover" />
+              <div id="placeholder-chapter-2" class="w-full h-full flex flex-col items-center justify-center p-6 text-center">
+                <span class="editorial-serif italic text-gold text-xl mb-1">Archival Plate II</span>
+                <p class="text-xs text-muted">Igbore High School &amp; Early Classroom Years (1988–2000)</p>
+                <span class="mt-4 text-[11px] uppercase tracking-widest text-gold border-b border-gold/40 pb-0.5">Archival photograph</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER III -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-5">
+            <div class="photo-slot relative aspect-[4/5] rounded-xl overflow-hidden bg-parchment border border-hairline">
+              <img id="img-chapter-3" src="" alt="2002 Wedding and Family" class="hidden w-full h-full object-cover" />
+              <div id="placeholder-chapter-3" class="w-full h-full flex flex-col items-center justify-center p-6 text-center">
+                <span class="editorial-serif italic text-gold text-xl mb-1">Archival Plate III</span>
+                <p class="text-xs text-muted">The 2002 Union &amp; The Musa Household</p>
+                <span class="mt-4 text-[11px] uppercase tracking-widest text-gold border-b border-gold/40 pb-0.5">Archival photograph</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex items-center space-x-3">
+              <span class="text-xs uppercase tracking-[0.24em] text-gold font-semibold">Chapter III &bull; 2000 – 2002 &amp; Beyond</span>
+            </div>
+            <h2 class="editorial-serif text-3xl sm:text-4xl font-normal text-charcoal leading-snug">
+              September Resumption &amp; Building a Dynasty
+            </h2>
+            <div class="space-y-4 prose-copy">
+              <p class="drop-cap">
+                History often turns on ordinary mornings. In September 2000, on the very first day of school resumption at St. James Primary School, Funmilayo’s path crossed with Adekunle Ibrahim Musa, a man of noble bearing who would become the Olunla of Ilugunland. What began on that bright resumption morning blossomed into a partnership rooted in mutual respect, faith, and shared purpose.
+              </p>
+              <p>
+                In 2002, their union was celebrated in full splendor across Abeokuta. Families gathered first at Baba’s house in Ijeun Titun for the traditional engagement rites, followed by their civil marriage vows at the Ake Registry in Abeokuta South Local Government, culminating in a joyous reception at the UNAAB (now FUNAAB) Auditorium in Isale Igbeyin.
+              </p>
+              <p>
+                Together, Engr. Dr. (Chief) Adekunle Ibrahim Musa and Funmilayo built a home anchored in discipline, warmth, and prayer, welcoming three sons who remain the pride of their lives: Ayomide Temidayo Idris, Ayoyemi Temiloluwa Abdulakeem, and Ayokunle Temitayo Jamaldeen. Even while managing the bustling rhythm of raising three boys alongside full-time teaching, Funmilayo never set aside her own intellectual ambitions.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER IV -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-7 space-y-5 order-2 lg:order-1">
+            <div class="flex items-center space-x-3">
+              <span class="text-xs uppercase tracking-[0.24em] text-gold font-semibold">Chapter IV &bull; 2006 – 2024</span>
+            </div>
+            <h2 class="editorial-serif text-3xl sm:text-4xl font-normal text-charcoal leading-snug">
+              Scholarly Triumph &amp; Super Head Teacher I
+            </h2>
+            <div class="space-y-4 prose-copy">
+              <p class="drop-cap">
+                While many might have considered motherhood and an established teaching post reason enough to pause academic pursuits, Funmilayo pushed forward with quiet determination. Between 2006 and 2009, she studied at the University of Ado-Ekiti (now Ekiti State University, EKSU), earning her Bachelor’s degree while balancing family duties and professional commitments.
+              </p>
+              <p>
+                Years later, refusing to let age or life’s heavy demands limit her ceiling, she returned to Ekiti State University to pursue a Master of Science (MSc) in Educational Management. Through sleepless nights of research, travel, and rigorous coursework, she persevered, completing a PhD-grade MSc in 2024. Looking back across five decades, completing that MSc against every logistical and personal obstacle stands as the academic achievement she holds dearest to her heart.
+              </p>
+              <p>
+                Through decades of unwavering excellence in public education, she has risen steadily through the ranks to her current stature as <strong>Super Head Teacher I</strong>, a testament to the young girl who once studied after selling morning rice in Oke Igbore.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 order-1 lg:order-2">
+            <div class="photo-slot relative aspect-[4/5] rounded-xl overflow-hidden bg-parchment border border-hairline">
+              <img id="img-chapter-4" src="" alt="EKSU Graduation and Academic Milestone" class="hidden w-full h-full object-cover" />
+              <div id="placeholder-chapter-4" class="w-full h-full flex flex-col items-center justify-center p-6 text-center">
+                <span class="editorial-serif italic text-gold text-xl mb-1">Archival Plate IV</span>
+                <p class="text-xs text-muted">EKSU Graduation (2009 &amp; 2024) &amp; Leadership</p>
+                <span class="mt-4 text-[11px] uppercase tracking-widest text-gold border-b border-gold/40 pb-0.5">Archival photograph</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CHAPTER V -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-5">
+            <div class="photo-slot relative aspect-[4/5] rounded-xl overflow-hidden bg-parchment border border-hairline">
+              <img id="img-chapter-5" src="" alt="United Kingdom Journey" class="hidden w-full h-full object-cover" />
+              <div id="placeholder-chapter-5" class="w-full h-full flex flex-col items-center justify-center p-6 text-center">
+                <span class="editorial-serif italic text-gold text-xl mb-1">Archival Plate V</span>
+                <p class="text-xs text-muted">Manchester &bull; Shipley &bull; Huddersfield &bull; Bradford</p>
+                <span class="mt-4 text-[11px] uppercase tracking-widest text-gold border-b border-gold/40 pb-0.5">Archival photograph</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex items-center space-x-3">
+              <span class="text-xs uppercase tracking-[0.24em] text-gold font-semibold">Chapter V &bull; Full Circle</span>
+            </div>
+            <h2 class="editorial-serif text-3xl sm:text-4xl font-normal text-charcoal leading-snug">
+              From Four Months Old to Manchester
+            </h2>
+            <div class="space-y-4 prose-copy">
+              <p class="drop-cap">
+                Some chapters of a life can only be written by the hand of God. When Mama Abidemi passed away decades earlier in Abeokuta, Funmilayo’s baby sister, Elizabeth Oluwatoyin (Mummy Emerald), was only four months old, too young to remember their mother’s face, bound instead to her older sisters by survival and love.
+              </p>
+              <p>
+                Years later, that same four-month-old infant grew up, relocated to the United Kingdom, and extended an invitation for Funmilayo to join her abroad. It was a journey Funmilayo had never planned or imagined for herself, an unscripted gift of grace that brought tears of gratitude when she touched down in Manchester.
+              </p>
+              <p>
+                Touring the historic towns and scenic landscapes of Shipley, Huddersfield, and Bradford alongside the baby sister she had watched grow from infancy, Funmilayo marveled at how far God had carried the Sanyaolu daughters. Standing on foreign soil, looking back at the paths of Oke Igbore and Iso Tin Can, her heart overflowed with thanksgiving, a fitting prelude to her fiftieth birthday on December 18, 2026.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bottom Navigation to Tributes -->
+        <div class="pt-8 border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-4">
+          <button onclick="switchView('matrix')" class="text-sm text-muted hover:text-charcoal transition-colors">
+            Return to Lineage Matrix
+          </button>
+          <button onclick="switchView('tributes')" class="px-7 py-3.5 rounded-full bg-charcoal text-ivory text-sm font-medium tracking-wide hover:bg-gold transition-colors">
+            Read Family Tributes
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- VIEW 3: TRIBUTES & KEEPSAKE WALL                          -->
+    <!-- ========================================================= -->
+    <section id="view-tributes" class="view-panel hidden">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 border-b border-hairline pb-10">
+          <div>
+            <span class="text-xs uppercase tracking-[0.26em] text-gold font-semibold block mb-2">Voices of Love &amp; Honor</span>
+            <h1 class="editorial-serif text-4xl sm:text-5xl font-normal text-charcoal">
+              Tributes at Fifty
+            </h1>
+            <p class="mt-2 text-sm sm:text-base text-muted max-w-xl font-light">
+              Words of celebration from her husband, sons, and loved ones marking December 18, 2026.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tributes Grid -->
+        <div id="tributes-container" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Tribute 1: Husband -->
+          <div class="rounded-2xl bg-white p-8 border border-hairline shadow-[0_2px_12px_rgba(30,28,26,0.02)] flex flex-col justify-between space-y-6">
+            <p class="editorial-serif italic text-xl leading-relaxed text-charcoal">
+              “Since that first day of resumption in September 2000 at St. James, you have been my peace, my wise counsel, and the steady heartbeat of our household. Watching you rise to Super Head Teacher I and earn your MSc fills me with immense pride. Happy 50th Birthday, Ajoke mi.”
+            </p>
+            <div class="pt-4 border-t border-hairline/70">
+              <p class="font-medium text-sm text-charcoal">Engr. Dr. (Chief) Adekunle Ibrahim Musa</p>
+              <p class="text-xs text-gold">The Olunla of Ilugunland &bull; Husband</p>
+            </div>
+          </div>
+
+          <!-- Tribute 2: The Sons -->
+          <div class="rounded-2xl bg-white p-8 border border-hairline shadow-[0_2px_12px_rgba(30,28,26,0.02)] flex flex-col justify-between space-y-6">
+            <p class="editorial-serif italic text-xl leading-relaxed text-charcoal">
+              “Mummy, every sacrifice you made, from your earliest days in Oke Igbore to studying late for your Master’s while raising the three of us, taught us what true strength looks like. You are our greatest teacher and our finest blessing. We celebrate your golden jubilee today and always.”
+            </p>
+            <div class="pt-4 border-t border-hairline/70">
+              <p class="font-medium text-sm text-charcoal">Ayomide, Ayoyemi &amp; Ayokunle Musa</p>
+              <p class="text-xs text-gold">Your Sons</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="border-t border-hairline bg-parchment/50 py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <p class="editorial-serif text-base text-charcoal">
+        Funmilayo Omobola Florence Musa <span class="italic text-muted">(née Sanyaolu)</span> &bull; 50th Birthday Archive
+      </p>
+      <p class="tracking-widest uppercase text-[11px]">
+        18 December 1976 to 18 December 2026
+      </p>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- SLIDE-OVER PROFILE DRAWER (FOR LINEAGE MATRIX NODES)      -->
+  <!-- ========================================================= -->
+  <div id="profile-drawer-backdrop" onclick="closeProfileDrawer()" class="fixed inset-0 bg-charcoal/40 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  <aside id="profile-drawer" aria-hidden="true" class="fixed top-0 right-0 h-full w-full max-w-md bg-ivory border-l border-hairline z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between overflow-y-auto">
+    <div class="p-7 sm:p-9 space-y-6">
+      <div class="flex items-center justify-between border-b border-hairline pb-4">
+        <span id="drawer-role" class="text-[11px] uppercase tracking-[0.24em] text-gold font-semibold">Family Lineage</span>
+        <button onclick="closeProfileDrawer()" class="p-2 rounded-full hover:bg-parchment text-charcoal transition-colors" aria-label="Close Profile">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Portrait Upload Box inside Drawer -->
+      <div class="photo-slot relative w-36 h-36 mx-auto rounded-full overflow-hidden bg-parchment border-2 border-gold/40 flex items-center justify-center">
+        <img id="drawer-photo-img" src="" alt="Family Portrait" class="hidden w-full h-full object-cover" />
+        <span id="drawer-initials" class="editorial-serif text-3xl text-gold font-semibold">F.M.</span>
+      </div>
+
+      <div class="text-center space-y-1">
+        <h3 id="drawer-name" class="editorial-serif text-3xl font-normal text-charcoal">Name</h3>
+        <p id="drawer-subtitle" class="text-xs italic text-muted">Title / Maiden Name</p>
+      </div>
+
+      <div class="pt-2 border-t border-hairline">
+        <p id="drawer-bio" class="text-sm sm:text-[15px] leading-relaxed text-charcoal/90 font-light">
+          Biography text...
+        </p>
+      </div>
+    </div>
+
+    <div class="p-6 border-t border-hairline bg-parchment/40 flex justify-end items-center">
+      <button onclick="closeProfileDrawer()" class="px-5 py-2 rounded-full border border-charcoal/25 text-xs uppercase tracking-wider font-medium hover:bg-charcoal hover:text-ivory transition-colors">
+        Close
+      </button>
+    </div>
+  </aside>
+
+  <div id="balloon-layer" aria-hidden="true"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
