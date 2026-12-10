@@ -1,0 +1,21 @@
+# Funmilayo Musa — Golden Jubilee
+
+> A tribute website celebrating the life, career, and family of Funmilayo Omobola Florence Musa (née Sanyaolu), a Nigerian educator and matriarch, born 18 December 1976 in Abeokuta. The site marks her 50th birthday and golden jubilee.
+
+## Key facts
+- Full name: Funmilayo Omobola Florence Musa (née Sanyaolu); also written Funmilayo Musa or Funmi Musa.
+- Born: 18 December 1976, Abeokuta, Ogun State, Nigeria.
+- Profession: Educator; title Super Head Teacher I.
+- Education: National Teachers' Institute, Kaduna; BSc/BA era at University of Ado-Ekiti (now Ekiti State University); MSc in Educational Management, Ekiti State University (2024).
+- Spouse: Engr. Dr. (Chief) Adekunle Ibrahim Musa, The Olunla of Ilugunland, Senior Lecturer at Olabisi Onabanjo University.
+- Children: Ayomide Temidayo Idris Musa, Ayoyemi Temiloluwa Abdulakeem Musa, Ayokunle Temitayo Jamaldeen Musa (aka Isaac).
+- The site is a 50th birthday tribute dated 18 December 2026.
+
+## Pages / sections
+- Home and family lineage matrix (Sanyaolu and Musa family).
+- Her Journey: five chapters from childhood in Oke Igbore to educational leadership and a United Kingdom trip.
+- Tributes from family.
+
+## Links
+- Website: https://sir-shaedy.github.io/funmilayo50/
+- Short link: https://tinyurl.com/funmilayo50
