@@ -254,7 +254,7 @@ const defaultImages = {
 };
 
 function tryLoadImage(basePath, onLoad) {
-  const exts = ['png', 'jpg', 'jpeg'];
+  const exts = ['jpg', 'jpeg', 'png'];
   (function attempt(idx) {
     if (idx >= exts.length) return;
     const ext = exts[idx];
