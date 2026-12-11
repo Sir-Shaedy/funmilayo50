@@ -37,7 +37,7 @@ const familyProfiles = {
   mummy_sewa: {
     initials: 'A.A.',
     role: 'Generation II · Younger Sister',
-    name: 'Abosede Abisoye Abdulakeem',
+    name: 'Abosede Abisoye Adeoye',
     subtitle: 'née Sanyaolu · “Mummy Sewa”',
     bio: 'Funmilayo’s younger sister and lifelong confidante. Together with her sisters, she helped nurture their baby sister after their mother’s early passing, sharing an unbreakable sisterly bond rooted in Abeokuta.',
     photoUrl: ''
