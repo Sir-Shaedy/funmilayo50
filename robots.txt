@@ -23,4 +23,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://sir-shaedy.github.io/funmilayo50/sitemap.xml
+Sitemap: https://funmilayomusa.online/sitemap.xml
