@@ -4,82 +4,82 @@
 const familyProfiles = {
   baba_sanyaolu: {
     initials: 'E.S.',
-    role: 'Generation I • Father',
+    role: 'Generation I · Father',
     name: 'Baba Ebenezer Sanyaolu',
-    subtitle: 'Paternal Patriarch • Abeokuta',
+    subtitle: 'Paternal Patriarch',
     bio: 'Father to Funmilayo, Abosede, and Elizabeth. A respected family patriarch in Abeokuta whose values of integrity, diligence, and community standing laid the foundation for the Sanyaolu daughters.',
     photoUrl: ''
   },
   mama_abidemi: {
     initials: 'A.S.',
-    role: 'Generation I • Mother',
+    role: 'Generation I · Mother',
     name: 'Mama Abidemi Sanyaolu',
     subtitle: 'née Akamo (In Loving Memory)',
     bio: 'Beloved mother of Funmilayo, Abosede, and Elizabeth. Though she passed away when her youngest daughter Elizabeth was only four months old, her gentle grace and memory remained an enduring spiritual anchor throughout Funmilayo’s life.',
     photoUrl: ''
   },
   mama_igbore: {
-    initials: 'M.O.',
-    role: 'Generation I • Maternal Guardian',
-    name: 'Mama Margaret Obadimu',
-    subtitle: 'Affectionately “Mama Igbore” • Elder Sister to Baba Sanyaolu',
-    bio: 'Following the passing of Mama Abidemi, Mama Margaret Obadimu welcomed young Funmilayo into her home at Oke Igbore. She raised her with unwavering love, discipline, and entrepreneurial spirit, teaching her the dignity of hard work as they sold food and wares together across Abeokuta.',
+    initials: 'J.O.',
+    role: 'Generation I · Maternal Guardian',
+    name: 'Janet Ebunoluwa Obadimu',
+    subtitle: 'Mama',
+    bio: 'Following the passing of Mama Abidemi, Janet Ebunoluwa Obadimu—a widowed mother of three—walked to Ijeun and carried young Funmilayo on her back to Oke Igbore, then returned for Abosede and the youngest daughter. She raised them with unwavering love and discipline, even arranging a Nana for Elizabeth when Funmilayo entered primary school. Janet considered stopping her businesses to support the family emotionally, while Funmilayo’s determined trading eventually became part of the household’s story and resilience.',
     photoUrl: ''
   },
   dad_musa: {
     initials: 'A.M.',
-    role: 'Generation II • Husband',
+    role: 'Generation II · Husband',
     name: 'Engr. Dr. (Chief) Adekunle Ibrahim Musa',
-    subtitle: 'The Olunla of Ilugunland • Senior Lecturer (Assistant Professor), Olabisi Onabanjo University',
+    subtitle: 'The Olunla of Ilugunland · NSE Abeokuta Chairman',
     bio: 'A distinguished traditional titleholder, academic, and professional engineer. He serves as Senior Lecturer (Assistant Professor) at Olabisi Onabanjo University and currently as Chairman of the Nigerian Society of Engineers (NSE), Abeokuta Branch. He is a Fellow of the Nigerian Society of Engineers (FNSE) and a Fellow of the Nigerian Institution of Mechanical Engineers (FNIMechE), among other professional bodies. He met Funmilayo in September 2000 on the first day of school resumption at St. James Primary School, Ijeun Titun. Married in 2002, their partnership has stood for over two decades as a model of devotion, wisdom, and shared leadership.',
     photoUrl: ''
   },
   mummy_sewa: {
     initials: 'A.A.',
-    role: 'Generation II • Younger Sister',
-    name: 'Abosede Adeoye',
-    subtitle: 'née Sanyaolu • “Mummy Sewa”',
+    role: 'Generation II · Younger Sister',
+    name: 'Abosede Abisoye Abdulakeem',
+    subtitle: 'née Sanyaolu · “Mummy Sewa”',
     bio: 'Funmilayo’s younger sister and lifelong confidante. Together with her sisters, she helped nurture their baby sister after their mother’s early passing, sharing an unbreakable sisterly bond rooted in Abeokuta.',
     photoUrl: ''
   },
   sulaimon_mom: {
     initials: 'B.S.',
-    role: 'Generation II • Eldest Sister',
+    role: 'Generation II · Eldest Sister',
     name: 'Bukola Ajoke Sodeinde',
-    subtitle: '“Mummy Sulaimon” • Maternal sister • Eldest daughter of Mama Abidemi',
+    subtitle: '“Mummy Sulaimon” · Maternal sister · Eldest daughter of Mama Abidemi',
     bio: 'Funmilayo’s eldest sister on their mother’s side, affectionately known as “Mummy Sulaimon.” Born to Mama Abidemi Sanyaolu (née Akamo), she is the firstborn among the daughters and holds a cherished place in the family’s maternal branch.',
     photoUrl: ''
   },
   mummy_emerald: {
     initials: 'E.O.',
-    role: 'Generation II • Youngest Sister',
+    role: 'Generation II · Youngest Sister',
     name: 'Elizabeth Oluwatoyin Oladayiye',
-    subtitle: 'née Sanyaolu • “Mummy Emerald”',
+    subtitle: 'née Sanyaolu · “Mummy Emerald”',
     bio: 'The youngest daughter, only four months old when their mother passed away, Elizabeth grew up under the watchful care of her sisters. Decades later, residing in the United Kingdom, she invited Funmilayo to join her, fulfilling an unforgettable tour across Manchester, Shipley, Huddersfield, and Bradford.',
     photoUrl: ''
   },
   son_ayomide: {
     initials: 'A.T.',
-    role: 'Generation III • First Son',
-    name: 'Ayomide Temidayo Idris Musa',
-    subtitle: 'B.Eng Mechanical Engineering (2023) • MSc in view, University of Ibadan',
+    role: 'Generation III · First Son',
+    name: 'Ayomide Temidayo Musa',
+    subtitle: 'B.Eng Mechanical Engineering (2023)',
     bio: 'The eldest son of the Musa household, carrying forward the scholarly dedication, resilience, and family values instilled by his mother and father. He earned a B.Eng in Mechanical Engineering in 2023 and is pursuing an MSc at the University of Ibadan, having completed his final internal defense.',
     photoUrl: ''
   },
   son_ayoyemi: {
     initials: 'A.T.',
-    role: 'Generation III • Second Son',
-    name: 'Ayoyemi Temiloluwa Abdulakeem Musa',
+    role: 'Generation III · Second Son',
+    name: 'Ayoyemi Temiloluwa Musa',
     subtitle: 'B.Eng Electrical Electronics Engineering (2026)',
     bio: 'Second son of the family, raised amidst his mother’s inspiring journey from classroom teacher to Super Head Teacher I and MSc scholar. He earned a B.Eng in Electrical Electronics Engineering in 2026 and continues the family’s tradition of excellence.',
     photoUrl: ''
   },
   son_ayokunle: {
     initials: 'A.T.',
-    role: 'Generation III • Third Son',
-    name: 'Ayokunle Temitayo Jamaldeen Musa',
-    subtitle: 'aka “Isaac” • Turning 10 • Pry 6 • Head Boy, Emmanuel College, Obantoko',
-    bio: 'Youngest of the three Musa brothers, affectionately known as “Isaac,” and a co-celebrant of this golden jubilee as he turns ten. He is in Primary 6 and serves as head boy of Emmanuel College, Obantoko, already showing the leadership and promise of his family.',
+    role: 'Generation III · Third Son',
+    name: 'Ayokunle Temitayo Musa',
+    subtitle: 'aka “Isaac” · Turning 10 · Head Boy, Emmanuel Kiddies Academy',
+    bio: 'Youngest of the three Musa brothers, affectionately known as “Isaac,” and a co-celebrant of this golden jubilee as he turns ten. He serves as head boy of Emmanuel Kiddies Academy, already showing the leadership and promise of his family.',
     celebrant: true,
     photoUrl: ''
   }
