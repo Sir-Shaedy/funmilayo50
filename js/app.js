@@ -338,3 +338,14 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollReveal();
   setTimeout(() => launchBalloons(22), 450);
 });
+
+// =========================================================
+// 10. KEYBOARD: ESC CLOSES MENU / PROFILE DRAWER
+// =========================================================
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  const menu = document.getElementById('mobile-menu');
+  if (menu && menu.classList.contains('mm-open')) toggleMobileMenu();
+  const drawer = document.getElementById('profile-drawer');
+  if (drawer && !drawer.classList.contains('translate-x-full')) closeProfileDrawer();
+});
