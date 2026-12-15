@@ -53,8 +53,8 @@
           { "@type": "Person", "name": "Ayokunle Temitayo Musa" }
         ],
         "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Ekiti State University" },
-          { "@type": "CollegeOrUniversity", "name": "National Teachers' Institute, Kaduna" }
+          { "@type": "CollegeOrUniversity", "name": "Ekiti State University", "url": "https://eksu.edu.ng/" },
+          { "@type": "CollegeOrUniversity", "name": "National Teachers' Institute, Kaduna", "url": "https://www.nti.edu.ng/" }
         ],
         "knowsAbout": ["Primary education", "Teaching", "Educational management"],
         "award": "MSc in Educational Management (2024)"
@@ -80,31 +80,10 @@
     ]
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            ivory: '#FAF7F2',
-            parchment: '#F3EDE2',
-            charcoal: '#1E1C1A',
-            muted: '#5C564E',
-            gold: '#A68246',
-            goldLight: '#C5A467',
-            hairline: '#E2D9C8',
-          },
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
+  <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body class="min-h-screen flex flex-col selection:bg-gold/20 selection:text-charcoal">
@@ -458,6 +437,11 @@
           <p class="editorial-serif italic text-xl sm:text-2xl text-muted max-w-2xl mx-auto">
             “She never believed she could reach so far considering the early difficulty, yet grace carried every step.”
           </p>
+          <div class="pt-3 print-hide">
+            <button onclick="window.print()" class="px-6 py-3 rounded-full border border-charcoal/25 text-charcoal text-xs uppercase tracking-widest font-medium hover:border-charcoal hover:bg-ivory transition-colors">
+              Print / Save PDF
+            </button>
+          </div>
         </div>
       </div>
 
@@ -492,7 +476,7 @@
                 On the eighteenth of December, 1976, Funmilayo Omobola Florence was born at Lantoro Hospital in the historic rock city of Abeokuta to Baba Ebenezer Sanyaolu and Mama Abidemi Sanyaolu (née Akamo). Her earliest memories were shaped during her first five years in the close-knit neighborhood of Isale Ijeun, where family warmth filled the compound. Yet life tested the young household early: Mama Abidemi passed away when Funmilayo’s youngest sister, Elizabeth Oluwatoyin, was a fragile infant of just four months old.
               </p>
               <p>
-                After Mama Abidemi died, the girls needed someone to hold the family together. That person was Janet Ebunoluwa Obadimu, known and loved as <em>Mama Igbore</em>. Janet was already a widow raising three children of her own, but she still came to Ijeun for Funmilayo. She carried her on her back to Oke Igbore, then returned for Abosede, and went back once more for the youngest daughter. She brought all three girls into her home and made room for them in her heart. When Funmilayo started primary school and the baby was still very small, Janet found a Nana to care for her. She even thought about giving up her businesses so she could be more present for the family. That was the kind of woman she was. She gave what she had, and somehow found the strength to give more.
+                After Mama Abidemi died, the girls needed someone to hold the family together. That person was Janet Ebunoluwa Obadimu, known and loved as <em>Mama Igbore</em>. Janet was already a widow raising three children of her own, but she still came to Ijeun for Funmilayo. She carried her on her back to Oke Igbore, then returned for Abosede, and went back once more for the youngest daughter. She brought all three girls into her home and made room for them in her heart. When Funmilayo started primary school and the baby was still very small, Janet found a Nanny to care for her. She even thought about giving up her businesses so she could be more present for the family. That was the kind of woman she was. She gave what she had, and somehow found the strength to give more.
               </p>
               <p>
                 Across the schoolyard and the winding streets of Abeokuta, Funmilayo became known as <em>“Omo Iya Pupa”</em> and <em>“Omo Iya Olounje.”</em> She saw other children hawking for their families and asked Mama Igbore if she could do the same. Janet refused because she believed it was wrong to make a child work that way. But Funmilayo was determined. One day, while Janet was away, she filled bottles with kerosene and went out to sell them. She sold everything that day. A keg was worth 50 kobo. During the holidays, she kept asking until Janet finally allowed her to help. Whenever people gathered, Funmilayo would persuade Mama Igbore to cook so she could sell the food. She sold fish with Deji Obadimu, whom she called Bro Deji and whom the family knows as Daddy Kanyisola. She roasted corn when she visited Baba Sanyaolu, sold water, and even kept food beneath Mrs Sogbaike's table at school so she could sell it later. These were small beginnings, but they taught her how to work, how to care for others, and how to keep going.
@@ -517,10 +501,10 @@
                 Stepping into adolescence at Igbore High School between 1988 and 1994, Funmilayo carried the same disciplined focus from the marketplace into her studies. Having grown up surrounded by children in the morning food stalls of Oke Igbore, she discovered a natural gift for guiding, nurturing, and instructing young minds. Teaching was never merely an occupation she stumbled upon; it was a calling aligned with her deepest temperament.
               </p>
               <p>
-                Determined to formalize her passion, she pursued professional teacher training through the National Teachers’ Institute (NTI), Kaduna. Upon completing her NTI qualification, she stepped into the classroom as a dedicated educator, beginning her teaching journey at St. James Nursery and Primary School in Ijeun Titun.
+                Determined to formalize her passion, she pursued professional teacher training through the <a href="https://www.nti.edu.ng/" target="_blank" rel="noopener">National Teachers’ Institute (NTI), Kaduna</a>. Upon completing her NTI qualification, she stepped into the classroom as a dedicated educator, beginning her teaching journey at St. James Nursery and Primary School in Ijeun Titun.
               </p>
               <p>
-                Her reputation for patience, classroom order, and genuine care for every child followed her as she later served at Oyinlola Nursery and Primary School, and subsequently at Akin Gbogboade School in Ita Iyalode following her marriage. In every school hall she entered, parents trusted her implicitly, recognizing in her the rare teacher who treated every pupil as her own.
+                Her reputation for patience, classroom order, and genuine care for every child followed her as she later served at Oyinlola Nursery and Primary School, and subsequently at <a href="https://www.google.com/local/place/fid/0x103a4dc7e4827eef:0x1a7a87e04da07072/photosphere?iu=https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid%3DABqoGP0B9VM_4rO9DIeMyg%26cb_client%3Dsearch.gws-prod.grass%26yaw%3D200.2505%26pitch%3D0%26thumbfov%3D100%26w%3D0%26h%3D0&amp;ik=CAISFkFCcW9HUDBCOVZNXzRyTzlESWVNeWc%3D&amp;vp=DSFASEM&amp;sa=X&amp;ved=2ahUKEwjJ47LaoNSYAxU9W0EAHTnONmEQpx96BAglEAQ" target="_blank" rel="noopener">Akin Gbogboade School</a> in Ita Iyalode following her marriage. In every school hall she entered, parents trusted her implicitly, recognizing in her the rare teacher who treated every pupil as her own.
               </p>
             </div>
           </div>
@@ -582,10 +566,10 @@
             </h2>
             <div class="space-y-4 prose-copy">
               <p class="drop-cap">
-                While many might have considered motherhood and an established teaching post reason enough to pause academic pursuits, Funmilayo pushed forward with quiet determination. Between 2006 and 2009, she studied at the University of Ado-Ekiti (now Ekiti State University, EKSU), earning her Bachelor’s degree while balancing family duties and professional commitments.
+                While many might have considered motherhood and an established teaching post reason enough to pause academic pursuits, Funmilayo pushed forward with quiet determination. Between 2006 and 2009, she studied at the University of Ado-Ekiti (now <a href="https://eksu.edu.ng/" target="_blank" rel="noopener">Ekiti State University</a>, EKSU), earning her Bachelor’s degree while balancing family duties and professional commitments.
               </p>
               <p>
-                Years later, refusing to let age or life’s heavy demands limit her ceiling, she returned to Ekiti State University to pursue a Master of Science (MSc) in Educational Management. Through sleepless nights of research, travel, and rigorous coursework, she persevered, completing a PhD-grade MSc in 2024. Looking back across five decades, completing that MSc against every logistical and personal obstacle stands as the academic achievement she holds dearest to her heart.
+                Years later, refusing to let age or life’s heavy demands limit her ceiling, she returned to <a href="https://eksu.edu.ng/" target="_blank" rel="noopener">Ekiti State University</a> to pursue a Master of Science (MSc) in Educational Management. Through sleepless nights of research, travel, and rigorous coursework, she persevered, completing a PhD-grade MSc in 2024. Looking back across five decades, completing that MSc against every logistical and personal obstacle stands as the academic achievement she holds dearest to her heart.
               </p>
               <p>
                 Her service in public education deepened when she joined the State Universal Basic Education Board (SUBEB) in 2004. She began at a primary school in Idi Ori, Abeokuta North, where she spent a few months before being transferred to Owu Methodist Primary School in Amukankan. She later moved to Muslim Model School in Ago Oko, where she still serves today as Super Head Teacher I.
@@ -669,6 +653,11 @@
             <p class="mt-2 text-sm sm:text-base text-muted max-w-xl font-light">
               Words of celebration from her husband, sons, and loved ones marking December 18, 2026.
             </p>
+          </div>
+          <div class="print-hide">
+            <button onclick="window.print()" class="px-6 py-3 rounded-full border border-charcoal/25 text-charcoal text-xs uppercase tracking-widest font-medium hover:border-charcoal hover:bg-parchment transition-colors">
+              Print / Save PDF
+            </button>
           </div>
         </div>
 
@@ -797,7 +786,7 @@
   <!-- ========================================================= -->
   <!-- SLIDE-OVER PROFILE DRAWER (FOR LINEAGE MATRIX NODES)      -->
   <!-- ========================================================= -->
-  <div id="profile-drawer-backdrop" onclick="closeProfileDrawer()" class="fixed inset-0 bg-charcoal/40 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  <div id="profile-drawer-backdrop" onclick="closeProfileDrawer()" class="fixed inset-0 bg-charcoal/40 backdrop-blur-sm z-50 hidden transition-opacity"></div>
   <aside id="profile-drawer" aria-hidden="true" class="fixed top-0 right-0 h-full w-full max-w-md bg-ivory border-l border-hairline z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between overflow-y-auto">
     <div class="p-7 sm:p-9 space-y-6">
       <div class="flex items-center justify-between border-b border-hairline pb-4">

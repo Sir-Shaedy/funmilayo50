@@ -1,0 +1,25 @@
+{
+  "name": "family-website",
+  "version": "1.0.0",
+  "description": "Golden jubilee tribute site for Funmilayo Musa",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i css/tailwind.src.css -o css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i css/tailwind.src.css -o css/tailwind.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sir-Shaedy/funmilayo50.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sir-Shaedy/funmilayo50/issues"
+  },
+  "homepage": "https://github.com/Sir-Shaedy/funmilayo50#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

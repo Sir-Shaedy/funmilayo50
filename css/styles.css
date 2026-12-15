@@ -290,3 +290,138 @@ img.is-loaded {
     transition: none;
   }
 }
+
+/* Prose links */
+.prose-copy a {
+  color: #A68246;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+.prose-copy a:hover {
+  color: #1E1C1A;
+}
+
+/* =========================================================
+   PRINT / SAVE AS PDF (keepsake)
+   ========================================================= */
+@media print {
+  @page {
+    margin: 16mm 14mm;
+  }
+
+  html, body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  header,
+  footer,
+  #balloon-layer,
+  #mobile-menu,
+  #profile-drawer-backdrop,
+  #profile-drawer,
+  .print-hide {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  .view-panel,
+  .reveal,
+  .view-in,
+  .view-out {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  img {
+    max-width: 100% !important;
+    opacity: 1 !important;
+  }
+
+  .photo-slot,
+  .rounded-2xl,
+  .rounded-xl {
+    box-shadow: none !important;
+  }
+
+  .hero-title .hero-line > span {
+    transform: none !important;
+    animation: none !important;
+  }
+  .hero-accent {
+    animation: none !important;
+    background: none !important;
+    color: #A68246 !important;
+    -webkit-text-fill-color: #A68246 !important;
+  }
+
+  .prose-copy {
+    font-size: 11pt !important;
+    line-height: 1.6 !important;
+    color: #111 !important;
+  }
+  .prose-copy p {
+    orphans: 3;
+    widows: 3;
+  }
+  h1, h2, h3, h4 {
+    color: #111 !important;
+  }
+  .drop-cap::first-letter {
+    font-size: 3rem !important;
+  }
+
+  /* Journey: single column with bounded images */
+  #view-journey article {
+    display: block !important;
+  }
+  #view-journey article > div {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  #view-journey .photo-slot {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0 0 10pt 0 !important;
+    max-height: 95mm;
+  }
+  #view-journey .photo-slot img {
+    max-height: 95mm;
+    width: auto;
+    max-width: 100%;
+  }
+
+  /* Tributes: single column, never split a card across pages */
+  #tributes-container {
+    display: block !important;
+  }
+  #tributes-container > div {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0 0 14pt 0 !important;
+    box-shadow: none !important;
+    border: 1px solid #d8cfbf !important;
+    background: #fff !important;
+  }
+
+  a {
+    color: #111 !important;
+    text-decoration: underline;
+  }
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8.5pt;
+    word-break: break-all;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
