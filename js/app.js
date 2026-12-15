@@ -32,11 +32,7 @@ const familyProfiles = {
     name: 'Engr. Dr. (Chief) Adekunle Ibrahim Musa',
     subtitle: 'The Olunla of Ilugunland · NSE Abeokuta Chairman',
     bio: 'A distinguished traditional titleholder, academic, and professional engineer. He serves as Senior Lecturer (Assistant Professor) at Olabisi Onabanjo University and currently as Chairman of the Nigerian Society of Engineers (NSE), Abeokuta Branch. He is a Fellow of the Nigerian Society of Engineers (FNSE) and a Fellow of the Nigerian Institution of Mechanical Engineers (FNIMechE), among other professional bodies. He met Funmilayo in September 2000 on the first day of school resumption at St. James Primary School, Ijeun Titun. Married in 2002, their partnership has stood for over two decades as a model of devotion, wisdom, and shared leadership.',
-    links: [
-      { label: 'Nigerian Society of Engineers (NSE)', url: 'https://nse.org.ng/' },
-      { label: 'Olabisi Onabanjo University', url: 'https://main.oouagoiwoye.edu.ng/' },
-      { label: 'NIMechE', url: 'https://nimechehq.org/' },
-    ],
+    bioHtml: 'A distinguished traditional titleholder, academic, and professional engineer. He serves as Senior Lecturer (Assistant Professor) at <a href="https://main.oouagoiwoye.edu.ng/" target="_blank" rel="noopener">Olabisi Onabanjo University</a> and currently as Chairman of the <a href="https://nse.org.ng/" target="_blank" rel="noopener">Nigerian Society of Engineers (NSE)</a>, Abeokuta Branch. He is a Fellow of the Nigerian Society of Engineers (FNSE) and a Fellow of the <a href="https://nimechehq.org/" target="_blank" rel="noopener">Nigerian Institution of Mechanical Engineers (FNIMechE)</a>, among other professional bodies. He met Funmilayo in September 2000 on the first day of school resumption at St. James Primary School, Ijeun Titun. Married in 2002, their partnership has stood for over two decades as a model of devotion, wisdom, and shared leadership.',
     photoUrl: ''
   },
   mummy_sewa: {
@@ -69,10 +65,7 @@ const familyProfiles = {
     name: 'Ayomide Temidayo Musa',
     subtitle: 'B.Eng Mechanical Engineering (2023) · Bells University of Technology, Ota',
     bio: 'The eldest son of the Musa household, carrying forward the scholarly dedication, resilience, and family values instilled by his mother and father. He earned a B.Eng in Mechanical Engineering in 2023 from Bells University of Technology, Ota, and is currently studying Industrial and Production Engineering (MSc) at the University of Ibadan, having completed his final internal defense.',
-    links: [
-      { label: 'Bells University of Technology', url: 'https://www.bellsuniversity.edu.ng/' },
-      { label: 'University of Ibadan', url: 'https://ui.edu.ng/content/home' },
-    ],
+    bioHtml: 'The eldest son of the Musa household, carrying forward the scholarly dedication, resilience, and family values instilled by his mother and father. He earned a B.Eng in Mechanical Engineering in 2023 from <a href="https://www.bellsuniversity.edu.ng/" target="_blank" rel="noopener">Bells University of Technology, Ota</a>, and is currently studying Industrial and Production Engineering (MSc) at the <a href="https://ui.edu.ng/content/home" target="_blank" rel="noopener">University of Ibadan</a>, having completed his final internal defense.',
     photoUrl: ''
   },
   son_ayoyemi: {
@@ -81,9 +74,7 @@ const familyProfiles = {
     name: 'Ayoyemi Temiloluwa Musa',
     subtitle: 'B.Eng Electrical and Electronics Engineering (First Class, 2026)',
     bio: 'Second son of the family, raised amidst his mother’s inspiring journey from classroom teacher to Super Head Teacher I and MSc scholar. He earned a First Class B.Eng in Electrical and Electronics Engineering in 2026 from Osun State University (UNIOSUN), continuing the family’s tradition of excellence.',
-    links: [
-      { label: 'Osun State University (UNIOSUN)', url: 'https://uniosun.edu.ng/' },
-    ],
+    bioHtml: 'Second son of the family, raised amidst his mother’s inspiring journey from classroom teacher to Super Head Teacher I and MSc scholar. He earned a First Class B.Eng in Electrical and Electronics Engineering in 2026 from <a href="https://uniosun.edu.ng/" target="_blank" rel="noopener">Osun State University (UNIOSUN)</a>, continuing the family’s tradition of excellence.',
     photoUrl: ''
   },
   son_ayokunle: {
@@ -209,7 +200,8 @@ function openProfileDrawer(profileId) {
   document.getElementById('drawer-role').textContent = profile.role;
   document.getElementById('drawer-name').textContent = profile.name;
   document.getElementById('drawer-subtitle').textContent = profile.subtitle;
-  document.getElementById('drawer-bio').textContent = profile.bio;
+  const bioEl = document.getElementById('drawer-bio');
+  if (profile.bioHtml) { bioEl.innerHTML = profile.bioHtml; } else { bioEl.textContent = profile.bio; }
 
   const imgEl = document.getElementById('drawer-photo-img');
   const initEl = document.getElementById('drawer-initials');
@@ -222,27 +214,6 @@ function openProfileDrawer(profileId) {
     imgEl.classList.add('hidden');
     initEl.textContent = profile.initials;
     initEl.classList.remove('hidden');
-  }
-
-  const linksEl = document.getElementById('drawer-links');
-  if (linksEl) {
-    linksEl.innerHTML = '';
-    if (profile.links && profile.links.length) {
-      profile.links.forEach(link => {
-        const a = document.createElement('a');
-        a.href = link.url;
-        a.target = '_blank';
-        a.rel = 'noopener';
-        a.textContent = link.label;
-        a.className = 'inline-flex items-center rounded-full border border-hairline bg-white px-3 py-1.5 text-[11px] uppercase tracking-wider text-charcoal hover:border-gold hover:text-gold transition-colors';
-        linksEl.appendChild(a);
-      });
-      linksEl.classList.remove('hidden');
-      linksEl.classList.add('flex');
-    } else {
-      linksEl.classList.add('hidden');
-      linksEl.classList.remove('flex');
-    }
   }
 
   document.getElementById('profile-drawer-backdrop').classList.remove('hidden');

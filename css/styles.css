@@ -475,13 +475,13 @@ img.is-loaded {
   color: #A68246;
 }
 
-/* Card external links */
-.card-link {
+/* Inline links inside profile drawer bio */
+#drawer-bio a {
   color: #A68246;
   text-decoration: underline;
   text-underline-offset: 2px;
   transition: color 0.2s ease;
 }
-.card-link:hover {
+#drawer-bio a:hover {
   color: #1E1C1A;
 }
