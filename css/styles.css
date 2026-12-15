@@ -340,7 +340,6 @@ img.is-loaded {
   }
 
   img {
-    max-width: 100% !important;
     opacity: 1 !important;
   }
 
@@ -372,29 +371,51 @@ img.is-loaded {
   }
   h1, h2, h3, h4 {
     color: #111 !important;
+    break-after: avoid;
+    page-break-after: avoid;
   }
   .drop-cap::first-letter {
     font-size: 3rem !important;
   }
 
-  /* Journey: single column with bounded images */
+  /* Journey: one chapter per page, compact photo, no blank boxes */
   #view-journey article {
     display: block !important;
+    break-before: page;
+    page-break-before: always;
+  }
+  #view-journey article:first-of-type {
+    break-before: auto;
+    page-break-before: auto;
   }
   #view-journey article > div {
     width: 100% !important;
     max-width: 100% !important;
   }
   #view-journey .photo-slot {
+    width: auto !important;
+    max-width: 72mm !important;
+    aspect-ratio: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 0 8pt 0 !important;
+    border-radius: 0 !important;
     break-inside: avoid;
     page-break-inside: avoid;
-    margin: 0 0 10pt 0 !important;
-    max-height: 95mm;
+  }
+  #view-journey .photo-slot > div {
+    height: auto !important;
   }
   #view-journey .photo-slot img {
-    max-height: 95mm;
-    width: auto;
-    max-width: 100%;
+    width: auto !important;
+    height: auto !important;
+    max-width: 100% !important;
+    max-height: 82mm !important;
+    border-radius: 0 !important;
+  }
+  #view-journey article .space-y-5 > div {
+    break-after: avoid;
+    page-break-after: avoid;
   }
 
   /* Tributes: single column, never split a card across pages */
@@ -410,6 +431,10 @@ img.is-loaded {
     background: #fff !important;
   }
 
+  #lineage-matrix-section .grid {
+    gap: 10pt !important;
+  }
+
   a {
     color: #111 !important;
     text-decoration: underline;
@@ -418,6 +443,9 @@ img.is-loaded {
     content: " (" attr(href) ")";
     font-size: 8.5pt;
     word-break: break-all;
+  }
+  a.no-url::after {
+    content: "" !important;
   }
 
   * {
