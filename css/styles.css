@@ -478,8 +478,10 @@ img.is-loaded {
 /* Inline links inside profile drawer bio */
 #drawer-bio a {
   color: #A68246;
+  font-weight: 500;
   text-decoration: underline;
-  text-underline-offset: 2px;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
   transition: color 0.2s ease;
 }
 #drawer-bio a:hover {
