@@ -453,3 +453,24 @@ img.is-loaded {
     print-color-adjust: exact;
   }
 }
+
+/* Share bar */
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E2D9C8;
+  border-radius: 9999px;
+  padding: 0.4rem 0.85rem;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5C564E;
+  background: #fff;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+.share-btn:hover {
+  border-color: #A68246;
+  color: #A68246;
+}

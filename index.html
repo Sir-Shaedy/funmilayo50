@@ -378,7 +378,7 @@
                     <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors leading-snug">
                       Ayomide Temidayo Musa
                     </h4>
-                    <p class="text-xs text-muted mt-1 italic">B.Eng Mechanical Engineering (2023)</p>
+                    <p class="text-xs text-muted mt-1 italic">B.Eng Mechanical Engineering (2023) &middot; Bells University of Technology, Ota</p>
                   </div>
                 </div>
               </div>
@@ -394,7 +394,7 @@
                     <h4 class="editorial-serif text-xl font-semibold text-charcoal group-hover:text-gold transition-colors leading-snug">
                       Ayoyemi Temiloluwa Musa
                     </h4>
-                    <p class="text-xs text-muted mt-1 italic">B.Eng Electrical Electronics Engineering (2026)</p>
+                    <p class="text-xs text-muted mt-1 italic">B.Eng Electrical and Electronics Engineering (First Class, 2026)</p>
                   </div>
                 </div>
               </div>
@@ -773,13 +773,22 @@
 
   <!-- Minimalist Footer -->
   <footer class="border-t border-hairline bg-parchment/50 py-10">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
-      <p class="editorial-serif text-base text-charcoal">
-        Funmilayo Omobola Florence Musa <span class="italic text-muted">(née Sanyaolu)</span> &middot; 50th Birthday Archive
-      </p>
-      <p class="tracking-widest uppercase text-[11px]">
-        18 December 1976 to 18 December 2026
-      </p>
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col items-center gap-5 text-xs text-muted">
+      <div class="flex flex-wrap items-center justify-center gap-2 print-hide">
+        <span class="text-[10px] uppercase tracking-widest text-muted">Share</span>
+        <a class="share-btn" target="_blank" rel="noopener" href="https://wa.me/?text=Celebrating%2050%20years%20of%20Funmilayo%20Omobola%20Florence%20Musa%20(n%C3%A9e%20Sanyaolu)%20https%3A%2F%2Ffunmilayomusa.online%2F">WhatsApp</a>
+        <a class="share-btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Celebrating%2050%20years%20of%20Funmilayo%20Omobola%20Florence%20Musa%20(n%C3%A9e%20Sanyaolu)&amp;url=https%3A%2F%2Ffunmilayomusa.online%2F">X</a>
+        <a class="share-btn" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffunmilayomusa.online%2F">Facebook</a>
+        <button type="button" id="copy-share-btn" onclick="copyShareLink()" class="share-btn">Copy link</button>
+      </div>
+      <div class="w-full flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+        <p class="editorial-serif text-base text-charcoal">
+          Funmilayo Omobola Florence Musa <span class="italic text-muted">(née Sanyaolu)</span> &middot; 50th Birthday Archive
+        </p>
+        <p class="tracking-widest uppercase text-[11px] sm:text-right">
+          18 December 1976 to 18 December 2026
+        </p>
+      </div>
     </div>
   </footer>
 
@@ -814,6 +823,8 @@
           Biography text...
         </p>
       </div>
+
+      <div id="drawer-links" class="pt-2 hidden flex-wrap gap-2"></div>
     </div>
 
     <div class="p-6 border-t border-hairline bg-parchment/40 flex justify-end items-center">

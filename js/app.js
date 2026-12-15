@@ -32,6 +32,11 @@ const familyProfiles = {
     name: 'Engr. Dr. (Chief) Adekunle Ibrahim Musa',
     subtitle: 'The Olunla of Ilugunland · NSE Abeokuta Chairman',
     bio: 'A distinguished traditional titleholder, academic, and professional engineer. He serves as Senior Lecturer (Assistant Professor) at Olabisi Onabanjo University and currently as Chairman of the Nigerian Society of Engineers (NSE), Abeokuta Branch. He is a Fellow of the Nigerian Society of Engineers (FNSE) and a Fellow of the Nigerian Institution of Mechanical Engineers (FNIMechE), among other professional bodies. He met Funmilayo in September 2000 on the first day of school resumption at St. James Primary School, Ijeun Titun. Married in 2002, their partnership has stood for over two decades as a model of devotion, wisdom, and shared leadership.',
+    links: [
+      { label: 'Nigerian Society of Engineers (NSE)', url: 'https://nse.org.ng/' },
+      { label: 'Olabisi Onabanjo University', url: 'https://main.oouagoiwoye.edu.ng/' },
+      { label: 'NIMechE', url: 'https://nimechehq.org/' },
+    ],
     photoUrl: ''
   },
   mummy_sewa: {
@@ -62,16 +67,23 @@ const familyProfiles = {
     initials: 'A.T.',
     role: 'Generation III · First Son',
     name: 'Ayomide Temidayo Musa',
-    subtitle: 'B.Eng Mechanical Engineering (2023)',
-    bio: 'The eldest son of the Musa household, carrying forward the scholarly dedication, resilience, and family values instilled by his mother and father. He earned a B.Eng in Mechanical Engineering in 2023 and is pursuing an MSc at the University of Ibadan, having completed his final internal defense.',
+    subtitle: 'B.Eng Mechanical Engineering (2023) · Bells University of Technology, Ota',
+    bio: 'The eldest son of the Musa household, carrying forward the scholarly dedication, resilience, and family values instilled by his mother and father. He earned a B.Eng in Mechanical Engineering in 2023 from Bells University of Technology, Ota, and is currently studying Industrial and Production Engineering (MSc) at the University of Ibadan, having completed his final internal defense.',
+    links: [
+      { label: 'Bells University of Technology', url: 'https://www.bellsuniversity.edu.ng/' },
+      { label: 'University of Ibadan', url: 'https://ui.edu.ng/content/home' },
+    ],
     photoUrl: ''
   },
   son_ayoyemi: {
     initials: 'A.T.',
     role: 'Generation III · Second Son',
     name: 'Ayoyemi Temiloluwa Musa',
-    subtitle: 'B.Eng Electrical Electronics Engineering (2026)',
-    bio: 'Second son of the family, raised amidst his mother’s inspiring journey from classroom teacher to Super Head Teacher I and MSc scholar. He earned a B.Eng in Electrical Electronics Engineering in 2026 and continues the family’s tradition of excellence.',
+    subtitle: 'B.Eng Electrical and Electronics Engineering (First Class, 2026)',
+    bio: 'Second son of the family, raised amidst his mother’s inspiring journey from classroom teacher to Super Head Teacher I and MSc scholar. He earned a First Class B.Eng in Electrical and Electronics Engineering in 2026 from Osun State University (UNIOSUN), continuing the family’s tradition of excellence.',
+    links: [
+      { label: 'Osun State University (UNIOSUN)', url: 'https://uniosun.edu.ng/' },
+    ],
     photoUrl: ''
   },
   son_ayokunle: {
@@ -212,6 +224,27 @@ function openProfileDrawer(profileId) {
     initEl.classList.remove('hidden');
   }
 
+  const linksEl = document.getElementById('drawer-links');
+  if (linksEl) {
+    linksEl.innerHTML = '';
+    if (profile.links && profile.links.length) {
+      profile.links.forEach(link => {
+        const a = document.createElement('a');
+        a.href = link.url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = link.label;
+        a.className = 'inline-flex items-center rounded-full border border-hairline bg-white px-3 py-1.5 text-[11px] uppercase tracking-wider text-charcoal hover:border-gold hover:text-gold transition-colors';
+        linksEl.appendChild(a);
+      });
+      linksEl.classList.remove('hidden');
+      linksEl.classList.add('flex');
+    } else {
+      linksEl.classList.add('hidden');
+      linksEl.classList.remove('flex');
+    }
+  }
+
   document.getElementById('profile-drawer-backdrop').classList.remove('hidden');
   document.getElementById('profile-drawer').classList.remove('translate-x-full');
   document.getElementById('profile-drawer').setAttribute('aria-hidden', 'false');
@@ -349,3 +382,33 @@ document.addEventListener('keydown', (e) => {
   const drawer = document.getElementById('profile-drawer');
   if (drawer && !drawer.classList.contains('translate-x-full')) closeProfileDrawer();
 });
+
+// =========================================================
+// 11. SHARE: COPY LINK
+// =========================================================
+function copyShareLink() {
+  const url = 'https://funmilayomusa.online/';
+  const btn = document.getElementById('copy-share-btn');
+  const show = () => {
+    if (!btn) return;
+    const original = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => { btn.textContent = original; }, 1800);
+  };
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = url;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    show();
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(show).catch(fallback);
+  } else {
+    fallback();
+  }
+}
