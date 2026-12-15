@@ -474,3 +474,14 @@ img.is-loaded {
   border-color: #A68246;
   color: #A68246;
 }
+
+/* Card external links */
+.card-link {
+  color: #A68246;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s ease;
+}
+.card-link:hover {
+  color: #1E1C1A;
+}
