@@ -21,9 +21,9 @@ const familyProfiles = {
   mama_igbore: {
     initials: 'J.O.',
     role: 'Generation I · Maternal Guardian',
-    name: 'Janet Ebunoluwa Obadimu',
+    name: 'Juliana Ebunoluwa Obadimu',
     subtitle: 'Mama',
-    bio: 'Following the passing of Mama Abidemi, Janet Ebunoluwa Obadimu—a widowed mother of three—walked to Ijeun and carried young Funmilayo on her back to Oke Igbore, then returned for Abosede and the youngest daughter. She raised them with unwavering love and discipline, even arranging a Nana for Elizabeth when Funmilayo entered primary school. Janet considered stopping her businesses to support the family emotionally, while Funmilayo’s determined trading eventually became part of the household’s story and resilience.',
+    bio: 'Following the passing of Mama Abidemi, Juliana Ebunoluwa Obadimu, a widowed mother of three, walked to Ijeun and carried young Funmilayo on her back to Oke Igbore, then returned for Abosede and the youngest daughter. She raised them with unwavering love and discipline, even arranging a Nanny for Elizabeth when Funmilayo entered primary school. Juliana considered stopping her businesses to support the family emotionally, while Funmilayo’s determined trading eventually became part of the household’s story and resilience.',
     photoUrl: ''
   },
   dad_musa: {
